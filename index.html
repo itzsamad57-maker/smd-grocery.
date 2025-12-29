@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SMD Grocery</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #e8f5e9;
+      text-align: center;
+      padding: 30px;
+    }
+    h1 { color: green; }
+    .item {
+      background: white;
+      margin: 10px auto;
+      padding: 15px;
+      width: 250px;
+      border-radius: 10px;
+    }
+    button {
+      background: green;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 20px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>SMD Grocery</h1>
+<p>Gaon ka apna grocery store</p>
+
+<div class="item">🥛 Milk – ₹60</div>
+<div class="item">🍚 Rice – ₹55</div>
+<div class="item">🛢️ Oil – ₹140</div>
+
+<button onclick="order()">Order on WhatsApp</button>
+
+<script>
+function order() {
+  window.location.href =
+  "https://wa.me/9717312869?text=Hello%20SMD%20Grocery%2C%20mujhe%20order%20karna%20hai";
+}
+</script>
+
+</body>
+</html>
